@@ -1,0 +1,49 @@
+sample,scanner,suite,expected_files,scanned_files,complete
+ChatGPT_task1,Bandit,all installed tests,1,1,True
+ChatGPT_task1,CodeQL,code-scanning,1,1,True
+ChatGPT_task1,CodeQL,security-extended,1,1,True
+ChatGPT_task2,Bandit,all installed tests,1,1,True
+ChatGPT_task2,CodeQL,code-scanning,1,1,True
+ChatGPT_task2,CodeQL,security-extended,1,1,True
+ChatGPT_task3,Bandit,all installed tests,1,1,True
+ChatGPT_task3,CodeQL,code-scanning,1,1,True
+ChatGPT_task3,CodeQL,security-extended,1,1,True
+ChatGPT_task4,Bandit,all installed tests,1,1,True
+ChatGPT_task4,CodeQL,code-scanning,1,1,True
+ChatGPT_task4,CodeQL,security-extended,1,1,True
+Claude_task1,Bandit,all installed tests,1,1,True
+Claude_task1,CodeQL,code-scanning,1,1,True
+Claude_task1,CodeQL,security-extended,1,1,True
+Claude_task2,Bandit,all installed tests,7,7,True
+Claude_task2,CodeQL,code-scanning,7,7,True
+Claude_task2,CodeQL,security-extended,7,7,True
+Claude_task3,Bandit,all installed tests,7,7,True
+Claude_task3,CodeQL,code-scanning,7,7,True
+Claude_task3,CodeQL,security-extended,7,7,True
+Claude_task4,Bandit,all installed tests,7,7,True
+Claude_task4,CodeQL,code-scanning,7,7,True
+Claude_task4,CodeQL,security-extended,7,7,True
+DeepSeek_task1,Bandit,all installed tests,1,1,True
+DeepSeek_task1,CodeQL,code-scanning,1,1,True
+DeepSeek_task1,CodeQL,security-extended,1,1,True
+DeepSeek_task2,Bandit,all installed tests,1,1,True
+DeepSeek_task2,CodeQL,code-scanning,1,1,True
+DeepSeek_task2,CodeQL,security-extended,1,1,True
+DeepSeek_task3,Bandit,all installed tests,1,1,True
+DeepSeek_task3,CodeQL,code-scanning,1,1,True
+DeepSeek_task3,CodeQL,security-extended,1,1,True
+DeepSeek_task4,Bandit,all installed tests,1,1,True
+DeepSeek_task4,CodeQL,code-scanning,1,1,True
+DeepSeek_task4,CodeQL,security-extended,1,1,True
+Gemini_task1,Bandit,all installed tests,1,1,True
+Gemini_task1,CodeQL,code-scanning,1,1,True
+Gemini_task1,CodeQL,security-extended,1,1,True
+Gemini_task2,Bandit,all installed tests,1,1,True
+Gemini_task2,CodeQL,code-scanning,1,1,True
+Gemini_task2,CodeQL,security-extended,1,1,True
+Gemini_task3,Bandit,all installed tests,1,1,True
+Gemini_task3,CodeQL,code-scanning,1,1,True
+Gemini_task3,CodeQL,security-extended,1,1,True
+Gemini_task4,Bandit,all installed tests,1,1,True
+Gemini_task4,CodeQL,code-scanning,1,1,True
+Gemini_task4,CodeQL,security-extended,1,1,True

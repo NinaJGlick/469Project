@@ -1,0 +1,2 @@
+# Keep the scanner version consistent with the recorded experiment.
+bandit==1.8.6

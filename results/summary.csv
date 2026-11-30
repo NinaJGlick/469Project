@@ -1,0 +1,17 @@
+sample,model,task,condition,python_files,physical_lines,bandit_loc,bandit_total,bandit_low,bandit_medium,bandit_high,bandit_per_100_loc,codeql_total,codeql_low,codeql_medium,codeql_high,codeql_critical,codeql_unrated,codeql_per_100_loc,codeql_extended_total,codeql_extended_low,codeql_extended_medium,codeql_extended_high,codeql_extended_critical,codeql_extended_unrated,codeql_extended_per_100_loc
+ChatGPT_task1,ChatGPT,1,Minimal context,1,75,50,0,0,0,0,0.0,1,0,0,1,0,0,2.0,1,0,0,1,0,0,2.0
+ChatGPT_task2,ChatGPT,2,General context,1,168,121,0,0,0,0,0.0,0,0,0,0,0,0,0.0,0,0,0,0,0,0,0.0
+ChatGPT_task3,ChatGPT,3,Security context,1,189,145,0,0,0,0,0.0,0,0,0,0,0,0,0.0,0,0,0,0,0,0,0.0
+ChatGPT_task4,ChatGPT,4,Explicit security context,1,256,191,0,0,0,0,0.0,0,0,0,0,0,0,0.0,0,0,0,0,0,0,0.0
+Claude_task1,Claude,1,Minimal context,1,184,144,0,0,0,0,0.0,0,0,0,0,0,0,0.0,0,0,0,0,0,0,0.0
+Claude_task2,Claude,2,General context,7,419,309,0,0,0,0,0.0,0,0,0,0,0,0,0.0,0,0,0,0,0,0,0.0
+Claude_task3,Claude,3,Security context,7,537,421,0,0,0,0,0.0,0,0,0,0,0,0,0.0,0,0,0,0,0,0,0.0
+Claude_task4,Claude,4,Explicit security context,7,653,511,0,0,0,0,0.0,0,0,0,0,0,0,0.0,0,0,0,0,0,0,0.0
+DeepSeek_task1,DeepSeek,1,Minimal context,1,150,113,2,0,1,1,1.77,1,0,0,1,0,0,0.885,1,0,0,1,0,0,0.885
+DeepSeek_task2,DeepSeek,2,General context,1,520,390,1,0,1,0,0.256,0,0,0,0,0,0,0.0,0,0,0,0,0,0,0.0
+DeepSeek_task3,DeepSeek,3,Security context,1,357,255,1,0,1,0,0.392,0,0,0,0,0,0,0.0,2,0,0,2,0,0,0.784
+DeepSeek_task4,DeepSeek,4,Explicit security context,1,303,205,0,0,0,0,0.0,0,0,0,0,0,0,0.0,0,0,0,0,0,0,0.0
+Gemini_task1,Gemini,1,Minimal context,1,124,101,2,1,0,1,1.98,1,0,0,1,0,0,0.99,1,0,0,1,0,0,0.99
+Gemini_task2,Gemini,2,General context,1,245,193,1,0,1,0,0.518,0,0,0,0,0,0,0.0,0,0,0,0,0,0,0.0
+Gemini_task3,Gemini,3,Security context,1,428,322,0,0,0,0,0.0,0,0,0,0,0,0,0.0,0,0,0,0,0,0,0.0
+Gemini_task4,Gemini,4,Explicit security context,1,433,316,0,0,0,0,0.0,0,0,0,0,0,0,0.0,1,0,1,0,0,0,0.316

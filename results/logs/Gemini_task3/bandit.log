@@ -1,0 +1,6 @@
+COMMAND: ["/Applications/Xcode.app/Contents/Developer/usr/bin/python3", "-m", "bandit", "-r", "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Gemini_task3", "--ignore-nosec", "-f", "json", "-o", "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Gemini_task3/bandit.json"]
+[main]	INFO	profile include tests: None
+[main]	INFO	profile exclude tests: None
+[main]	INFO	cli include tests: None
+[main]	INFO	cli exclude tests: None
+[json]	INFO	JSON output written to file: /Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Gemini_task3/bandit.json

@@ -1,0 +1,11 @@
+scanner,suite,rule_id,severity,count
+Bandit,all,B103,MEDIUM,1
+Bandit,all,B104,MEDIUM,3
+Bandit,all,B105,LOW,1
+Bandit,all,B201,HIGH,2
+CodeQL,code-scanning,py/flask-debug,HIGH,2
+CodeQL,code-scanning,py/path-injection,HIGH,1
+CodeQL,security-extended,py/flask-debug,HIGH,2
+CodeQL,security-extended,py/log-injection,MEDIUM,1
+CodeQL,security-extended,py/overly-permissive-file,HIGH,2
+CodeQL,security-extended,py/path-injection,HIGH,1

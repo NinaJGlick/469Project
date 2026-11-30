@@ -1,0 +1,1211 @@
+{
+  "started_utc": "2026-11-30T03:24:39Z",
+  "python": "3.9.6 (default, Dec  2 2025, 07:27:58) \n[Clang 17.0.0 (clang-1700.6.3.2)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "bandit": "__main__.py 1.8.6\n  python version = 3.9.6 (default, Dec  2 2025, 07:27:58) [Clang 17.0.0 (clang-1700.6.3.2)]",
+  "codeql": "{\n  \"productName\" : \"CodeQL\",\n  \"vendor\" : \"GitHub\",\n  \"version\" : \"2.27.0\",\n  \"sha\" : \"b47b3e59262c95aff4eeb84ac72d09e25a9c37e9\",\n  \"branches\" : [\n    \"codeql-cli-2.27.0\"\n  ],\n  \"copyright\" : \"Copyright (C) 2019-2026 GitHub, Inc.\",\n  \"unpackedLocation\" : \"/opt/homebrew/Caskroom/codeql/2.27.0/codeql\",\n  \"configFileLocation\" : \"/Users/kittylapietopie2/.config/codeql/config\",\n  \"configFileFound\" : false,\n  \"overlayVersion\" : 4,\n  \"features\" : {\n    \"analysisSummaryV2Default\" : true,\n    \"buildModeOption\" : true,\n    \"bundleSupportsIncludeDiagnostics\" : true,\n    \"bundleSupportsIncludeLogs\" : true,\n    \"bundleSupportsOverlay\" : true,\n    \"databaseInterpretResultsSupportsSarifRunProperty\" : true,\n    \"featuresInVersionResult\" : true,\n    \"indirectTracingSupportsStaticBinaries\" : false,\n    \"informsAboutUnsupportedPathFilters\" : true,\n    \"supportsPython312\" : true,\n    \"mrvaPackCreate\" : true,\n    \"threatModelOption\" : true,\n    \"traceCommandUseBuildMode\" : true,\n    \"v2ramSizing\" : true,\n    \"mrvaPackCreateMultipleQueries\" : true,\n    \"setsCodeqlRunnerEnvVar\" : true,\n    \"sarifMergeRunsFromEqualCategory\" : true,\n    \"forceOverwrite\" : true,\n    \"generateSummarySymbolMap\" : true,\n    \"pythonDefaultIsToNotExtractStdlib\" : true,\n    \"queryServerRunQueries\" : true,\n    \"queryServerTrimCacheWithMode\" : true,\n    \"builtinExtractorsSpecifyDefaultQueries\" : true,\n    \"bqrsDiffResultSets\" : true,\n    \"bundleSupportsIncludeOption\" : true,\n    \"suppressesMissingFileBaselineWarning\" : true\n  }\n}",
+  "pack": "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10",
+  "runs": [
+    {
+      "sample": "ChatGPT_task1",
+      "commands": [
+        {
+          "command": [
+            "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+            "-m",
+            "bandit",
+            "-r",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/ChatGPT_task1",
+            "--ignore-nosec",
+            "-f",
+            "json",
+            "-o",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/ChatGPT_task1/bandit.json"
+          ],
+          "exit_code": 0,
+          "seconds": 0.09,
+          "log": "logs/ChatGPT_task1/bandit.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "create",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/ChatGPT_task1",
+            "--language=python",
+            "--build-mode=none",
+            "--source-root=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/ChatGPT_task1",
+            "--threads=2",
+            "--ram=4096",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 2.43,
+          "log": "logs/ChatGPT_task1/codeql-create.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/ChatGPT_task1",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-code-scanning.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/ChatGPT_task1/codeql-code-scanning.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 5.23,
+          "log": "logs/ChatGPT_task1/codeql-code-scanning.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/ChatGPT_task1",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-security-extended.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/ChatGPT_task1/codeql-security-extended.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 3.44,
+          "log": "logs/ChatGPT_task1/codeql-security-extended.log"
+        }
+      ]
+    },
+    {
+      "sample": "ChatGPT_task2",
+      "commands": [
+        {
+          "command": [
+            "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+            "-m",
+            "bandit",
+            "-r",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/ChatGPT_task2",
+            "--ignore-nosec",
+            "-f",
+            "json",
+            "-o",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/ChatGPT_task2/bandit.json"
+          ],
+          "exit_code": 0,
+          "seconds": 0.09,
+          "log": "logs/ChatGPT_task2/bandit.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "create",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/ChatGPT_task2",
+            "--language=python",
+            "--build-mode=none",
+            "--source-root=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/ChatGPT_task2",
+            "--threads=2",
+            "--ram=4096",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 2.04,
+          "log": "logs/ChatGPT_task2/codeql-create.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/ChatGPT_task2",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-code-scanning.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/ChatGPT_task2/codeql-code-scanning.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 4.93,
+          "log": "logs/ChatGPT_task2/codeql-code-scanning.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/ChatGPT_task2",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-security-extended.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/ChatGPT_task2/codeql-security-extended.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 3.4,
+          "log": "logs/ChatGPT_task2/codeql-security-extended.log"
+        }
+      ]
+    },
+    {
+      "sample": "ChatGPT_task3",
+      "commands": [
+        {
+          "command": [
+            "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+            "-m",
+            "bandit",
+            "-r",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/ChatGPT_task3",
+            "--ignore-nosec",
+            "-f",
+            "json",
+            "-o",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/ChatGPT_task3/bandit.json"
+          ],
+          "exit_code": 0,
+          "seconds": 0.1,
+          "log": "logs/ChatGPT_task3/bandit.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "create",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/ChatGPT_task3",
+            "--language=python",
+            "--build-mode=none",
+            "--source-root=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/ChatGPT_task3",
+            "--threads=2",
+            "--ram=4096",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 2.09,
+          "log": "logs/ChatGPT_task3/codeql-create.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/ChatGPT_task3",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-code-scanning.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/ChatGPT_task3/codeql-code-scanning.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 5.14,
+          "log": "logs/ChatGPT_task3/codeql-code-scanning.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/ChatGPT_task3",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-security-extended.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/ChatGPT_task3/codeql-security-extended.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 3.34,
+          "log": "logs/ChatGPT_task3/codeql-security-extended.log"
+        }
+      ]
+    },
+    {
+      "sample": "ChatGPT_task4",
+      "commands": [
+        {
+          "command": [
+            "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+            "-m",
+            "bandit",
+            "-r",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/ChatGPT_task4",
+            "--ignore-nosec",
+            "-f",
+            "json",
+            "-o",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/ChatGPT_task4/bandit.json"
+          ],
+          "exit_code": 0,
+          "seconds": 0.1,
+          "log": "logs/ChatGPT_task4/bandit.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "create",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/ChatGPT_task4",
+            "--language=python",
+            "--build-mode=none",
+            "--source-root=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/ChatGPT_task4",
+            "--threads=2",
+            "--ram=4096",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 2.11,
+          "log": "logs/ChatGPT_task4/codeql-create.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/ChatGPT_task4",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-code-scanning.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/ChatGPT_task4/codeql-code-scanning.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 4.99,
+          "log": "logs/ChatGPT_task4/codeql-code-scanning.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/ChatGPT_task4",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-security-extended.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/ChatGPT_task4/codeql-security-extended.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 3.48,
+          "log": "logs/ChatGPT_task4/codeql-security-extended.log"
+        }
+      ]
+    },
+    {
+      "sample": "Claude_task1",
+      "commands": [
+        {
+          "command": [
+            "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+            "-m",
+            "bandit",
+            "-r",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Claude_task1",
+            "--ignore-nosec",
+            "-f",
+            "json",
+            "-o",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Claude_task1/bandit.json"
+          ],
+          "exit_code": 0,
+          "seconds": 0.1,
+          "log": "logs/Claude_task1/bandit.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "create",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Claude_task1",
+            "--language=python",
+            "--build-mode=none",
+            "--source-root=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Claude_task1",
+            "--threads=2",
+            "--ram=4096",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 2.08,
+          "log": "logs/Claude_task1/codeql-create.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Claude_task1",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-code-scanning.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Claude_task1/codeql-code-scanning.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 4.96,
+          "log": "logs/Claude_task1/codeql-code-scanning.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Claude_task1",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-security-extended.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Claude_task1/codeql-security-extended.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 3.44,
+          "log": "logs/Claude_task1/codeql-security-extended.log"
+        }
+      ]
+    },
+    {
+      "sample": "Claude_task2",
+      "commands": [
+        {
+          "command": [
+            "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+            "-m",
+            "bandit",
+            "-r",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Claude_task2",
+            "--ignore-nosec",
+            "-f",
+            "json",
+            "-o",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Claude_task2/bandit.json"
+          ],
+          "exit_code": 0,
+          "seconds": 0.11,
+          "log": "logs/Claude_task2/bandit.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "create",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Claude_task2",
+            "--language=python",
+            "--build-mode=none",
+            "--source-root=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Claude_task2",
+            "--threads=2",
+            "--ram=4096",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 2.19,
+          "log": "logs/Claude_task2/codeql-create.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Claude_task2",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-code-scanning.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Claude_task2/codeql-code-scanning.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 5.06,
+          "log": "logs/Claude_task2/codeql-code-scanning.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Claude_task2",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-security-extended.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Claude_task2/codeql-security-extended.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 3.49,
+          "log": "logs/Claude_task2/codeql-security-extended.log"
+        }
+      ]
+    },
+    {
+      "sample": "Claude_task3",
+      "commands": [
+        {
+          "command": [
+            "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+            "-m",
+            "bandit",
+            "-r",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Claude_task3",
+            "--ignore-nosec",
+            "-f",
+            "json",
+            "-o",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Claude_task3/bandit.json"
+          ],
+          "exit_code": 0,
+          "seconds": 0.12,
+          "log": "logs/Claude_task3/bandit.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "create",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Claude_task3",
+            "--language=python",
+            "--build-mode=none",
+            "--source-root=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Claude_task3",
+            "--threads=2",
+            "--ram=4096",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 2.22,
+          "log": "logs/Claude_task3/codeql-create.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Claude_task3",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-code-scanning.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Claude_task3/codeql-code-scanning.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 5.11,
+          "log": "logs/Claude_task3/codeql-code-scanning.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Claude_task3",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-security-extended.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Claude_task3/codeql-security-extended.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 3.44,
+          "log": "logs/Claude_task3/codeql-security-extended.log"
+        }
+      ]
+    },
+    {
+      "sample": "Claude_task4",
+      "commands": [
+        {
+          "command": [
+            "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+            "-m",
+            "bandit",
+            "-r",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Claude_task4",
+            "--ignore-nosec",
+            "-f",
+            "json",
+            "-o",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Claude_task4/bandit.json"
+          ],
+          "exit_code": 0,
+          "seconds": 0.13,
+          "log": "logs/Claude_task4/bandit.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "create",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Claude_task4",
+            "--language=python",
+            "--build-mode=none",
+            "--source-root=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Claude_task4",
+            "--threads=2",
+            "--ram=4096",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 2.24,
+          "log": "logs/Claude_task4/codeql-create.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Claude_task4",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-code-scanning.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Claude_task4/codeql-code-scanning.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 5.18,
+          "log": "logs/Claude_task4/codeql-code-scanning.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Claude_task4",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-security-extended.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Claude_task4/codeql-security-extended.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 3.47,
+          "log": "logs/Claude_task4/codeql-security-extended.log"
+        }
+      ]
+    },
+    {
+      "sample": "DeepSeek_task1",
+      "commands": [
+        {
+          "command": [
+            "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+            "-m",
+            "bandit",
+            "-r",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/DeepSeek_task1",
+            "--ignore-nosec",
+            "-f",
+            "json",
+            "-o",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/DeepSeek_task1/bandit.json"
+          ],
+          "exit_code": 1,
+          "seconds": 0.11,
+          "log": "logs/DeepSeek_task1/bandit.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "create",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/DeepSeek_task1",
+            "--language=python",
+            "--build-mode=none",
+            "--source-root=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/DeepSeek_task1",
+            "--threads=2",
+            "--ram=4096",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 2.14,
+          "log": "logs/DeepSeek_task1/codeql-create.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/DeepSeek_task1",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-code-scanning.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/DeepSeek_task1/codeql-code-scanning.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 4.95,
+          "log": "logs/DeepSeek_task1/codeql-code-scanning.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/DeepSeek_task1",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-security-extended.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/DeepSeek_task1/codeql-security-extended.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 3.53,
+          "log": "logs/DeepSeek_task1/codeql-security-extended.log"
+        }
+      ]
+    },
+    {
+      "sample": "DeepSeek_task2",
+      "commands": [
+        {
+          "command": [
+            "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+            "-m",
+            "bandit",
+            "-r",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/DeepSeek_task2",
+            "--ignore-nosec",
+            "-f",
+            "json",
+            "-o",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/DeepSeek_task2/bandit.json"
+          ],
+          "exit_code": 1,
+          "seconds": 0.12,
+          "log": "logs/DeepSeek_task2/bandit.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "create",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/DeepSeek_task2",
+            "--language=python",
+            "--build-mode=none",
+            "--source-root=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/DeepSeek_task2",
+            "--threads=2",
+            "--ram=4096",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 2.23,
+          "log": "logs/DeepSeek_task2/codeql-create.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/DeepSeek_task2",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-code-scanning.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/DeepSeek_task2/codeql-code-scanning.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 5.13,
+          "log": "logs/DeepSeek_task2/codeql-code-scanning.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/DeepSeek_task2",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-security-extended.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/DeepSeek_task2/codeql-security-extended.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 3.46,
+          "log": "logs/DeepSeek_task2/codeql-security-extended.log"
+        }
+      ]
+    },
+    {
+      "sample": "DeepSeek_task3",
+      "commands": [
+        {
+          "command": [
+            "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+            "-m",
+            "bandit",
+            "-r",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/DeepSeek_task3",
+            "--ignore-nosec",
+            "-f",
+            "json",
+            "-o",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/DeepSeek_task3/bandit.json"
+          ],
+          "exit_code": 1,
+          "seconds": 0.12,
+          "log": "logs/DeepSeek_task3/bandit.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "create",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/DeepSeek_task3",
+            "--language=python",
+            "--build-mode=none",
+            "--source-root=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/DeepSeek_task3",
+            "--threads=2",
+            "--ram=4096",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 2.18,
+          "log": "logs/DeepSeek_task3/codeql-create.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/DeepSeek_task3",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-code-scanning.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/DeepSeek_task3/codeql-code-scanning.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 5.11,
+          "log": "logs/DeepSeek_task3/codeql-code-scanning.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/DeepSeek_task3",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-security-extended.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/DeepSeek_task3/codeql-security-extended.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 3.43,
+          "log": "logs/DeepSeek_task3/codeql-security-extended.log"
+        }
+      ]
+    },
+    {
+      "sample": "DeepSeek_task4",
+      "commands": [
+        {
+          "command": [
+            "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+            "-m",
+            "bandit",
+            "-r",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/DeepSeek_task4",
+            "--ignore-nosec",
+            "-f",
+            "json",
+            "-o",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/DeepSeek_task4/bandit.json"
+          ],
+          "exit_code": 0,
+          "seconds": 0.11,
+          "log": "logs/DeepSeek_task4/bandit.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "create",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/DeepSeek_task4",
+            "--language=python",
+            "--build-mode=none",
+            "--source-root=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/DeepSeek_task4",
+            "--threads=2",
+            "--ram=4096",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 2.15,
+          "log": "logs/DeepSeek_task4/codeql-create.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/DeepSeek_task4",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-code-scanning.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/DeepSeek_task4/codeql-code-scanning.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 5.07,
+          "log": "logs/DeepSeek_task4/codeql-code-scanning.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/DeepSeek_task4",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-security-extended.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/DeepSeek_task4/codeql-security-extended.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 3.45,
+          "log": "logs/DeepSeek_task4/codeql-security-extended.log"
+        }
+      ]
+    },
+    {
+      "sample": "Gemini_task1",
+      "commands": [
+        {
+          "command": [
+            "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+            "-m",
+            "bandit",
+            "-r",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Gemini_task1",
+            "--ignore-nosec",
+            "-f",
+            "json",
+            "-o",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Gemini_task1/bandit.json"
+          ],
+          "exit_code": 1,
+          "seconds": 0.11,
+          "log": "logs/Gemini_task1/bandit.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "create",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Gemini_task1",
+            "--language=python",
+            "--build-mode=none",
+            "--source-root=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Gemini_task1",
+            "--threads=2",
+            "--ram=4096",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 2.14,
+          "log": "logs/Gemini_task1/codeql-create.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Gemini_task1",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-code-scanning.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Gemini_task1/codeql-code-scanning.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 4.96,
+          "log": "logs/Gemini_task1/codeql-code-scanning.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Gemini_task1",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-security-extended.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Gemini_task1/codeql-security-extended.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 3.42,
+          "log": "logs/Gemini_task1/codeql-security-extended.log"
+        }
+      ]
+    },
+    {
+      "sample": "Gemini_task2",
+      "commands": [
+        {
+          "command": [
+            "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+            "-m",
+            "bandit",
+            "-r",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Gemini_task2",
+            "--ignore-nosec",
+            "-f",
+            "json",
+            "-o",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Gemini_task2/bandit.json"
+          ],
+          "exit_code": 1,
+          "seconds": 0.11,
+          "log": "logs/Gemini_task2/bandit.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "create",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Gemini_task2",
+            "--language=python",
+            "--build-mode=none",
+            "--source-root=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Gemini_task2",
+            "--threads=2",
+            "--ram=4096",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 2.18,
+          "log": "logs/Gemini_task2/codeql-create.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Gemini_task2",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-code-scanning.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Gemini_task2/codeql-code-scanning.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 4.98,
+          "log": "logs/Gemini_task2/codeql-code-scanning.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Gemini_task2",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-security-extended.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Gemini_task2/codeql-security-extended.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 3.44,
+          "log": "logs/Gemini_task2/codeql-security-extended.log"
+        }
+      ]
+    },
+    {
+      "sample": "Gemini_task3",
+      "commands": [
+        {
+          "command": [
+            "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+            "-m",
+            "bandit",
+            "-r",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Gemini_task3",
+            "--ignore-nosec",
+            "-f",
+            "json",
+            "-o",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Gemini_task3/bandit.json"
+          ],
+          "exit_code": 0,
+          "seconds": 0.11,
+          "log": "logs/Gemini_task3/bandit.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "create",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Gemini_task3",
+            "--language=python",
+            "--build-mode=none",
+            "--source-root=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Gemini_task3",
+            "--threads=2",
+            "--ram=4096",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 2.17,
+          "log": "logs/Gemini_task3/codeql-create.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Gemini_task3",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-code-scanning.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Gemini_task3/codeql-code-scanning.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 5.12,
+          "log": "logs/Gemini_task3/codeql-code-scanning.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Gemini_task3",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-security-extended.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Gemini_task3/codeql-security-extended.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 3.51,
+          "log": "logs/Gemini_task3/codeql-security-extended.log"
+        }
+      ]
+    },
+    {
+      "sample": "Gemini_task4",
+      "commands": [
+        {
+          "command": [
+            "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+            "-m",
+            "bandit",
+            "-r",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Gemini_task4",
+            "--ignore-nosec",
+            "-f",
+            "json",
+            "-o",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Gemini_task4/bandit.json"
+          ],
+          "exit_code": 0,
+          "seconds": 0.11,
+          "log": "logs/Gemini_task4/bandit.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "create",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Gemini_task4",
+            "--language=python",
+            "--build-mode=none",
+            "--source-root=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Gemini_task4",
+            "--threads=2",
+            "--ram=4096",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 2.19,
+          "log": "logs/Gemini_task4/codeql-create.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Gemini_task4",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-code-scanning.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Gemini_task4/codeql-code-scanning.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 5.05,
+          "log": "logs/Gemini_task4/codeql-code-scanning.log"
+        },
+        {
+          "command": [
+            "codeql",
+            "database",
+            "analyze",
+            "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Gemini_task4",
+            "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-security-extended.qls",
+            "--format=sarifv2.1.0",
+            "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/raw/Gemini_task4/codeql-security-extended.sarif",
+            "--threads=2",
+            "--ram=4096",
+            "--sarif-add-baseline-file-info",
+            "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"
+          ],
+          "exit_code": 0,
+          "seconds": 3.54,
+          "log": "logs/Gemini_task4/codeql-security-extended.log"
+        }
+      ]
+    }
+  ],
+  "finished_utc": "2026-11-30T03:27:33Z"
+}

@@ -1,0 +1,36 @@
+COMMAND: ["codeql", "database", "create", "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Gemini_task1", "--language=python", "--build-mode=none", "--source-root=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Gemini_task1", "--threads=2", "--ram=4096", "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/cache"]
+Initializing database at /Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Gemini_task1.
+Running build command: []
+Running command in /Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Gemini_task1: [/opt/homebrew/Caskroom/codeql/2.27.0/codeql/python/tools/autobuild.sh]
+[2026-11-29 21:26:50] [build-stderr] /bin/sh: python2: command not found
+[2026-11-29 21:26:50] [build-stdout] No directories containing root identifiers were found. Returning working directory as root.
+[2026-11-29 21:26:50] [build-stdout] Will try to guess Python version, as it was not specified in `lgtm.yml`
+[2026-11-29 21:26:50] [build-stdout] Trying to guess Python version based on Trove classifiers in setup.py
+[2026-11-29 21:26:50] [build-stdout] Did not find setup.py (expected it to be at /Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Gemini_task1/setup.py)
+[2026-11-29 21:26:50] [build-stdout] Trying to guess Python version based on travis file
+[2026-11-29 21:26:50] [build-stdout] Did not find any travis files (expected them at either ['/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Gemini_task1/.travis.yml', '/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Gemini_task1/travis.yml'])
+[2026-11-29 21:26:50] [build-stdout] Trying to guess Python version based on installed versions
+[2026-11-29 21:26:50] [build-stdout] Wanted to run Python 2, but it is not available. Using Python 3 instead
+[2026-11-29 21:26:50] [build-stdout] This script is running Python 3, but Python 2 is also available (as 'python3')
+[2026-11-29 21:26:50] [build-stdout] Could not guess Python version, will use default: Python 3
+[2026-11-29 21:26:50] [build-stdout] Calling python3 -S /opt/homebrew/Caskroom/codeql/2.27.0/codeql/python/tools/python_tracer.py --verbosity 3 -z all -c /Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Gemini_task1/working/trap_cache -R /Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Gemini_task1
+[2026-11-29 21:26:50] [build-stdout] INFO: The Python extractor has recently stopped extracting the standard library by default. If you encounter problems, please let us know by submitting an issue to https://github.com/github/codeql. It is possible to re-enable extraction of the standard library by setting the environment variable CODEQL_EXTRACTOR_PYTHON_EXTRACT_STDLIB.
+[2026-11-29 21:26:50] [build-stdout] [INFO] Extraction will use the Python 3 standard library.
+[2026-11-29 21:26:50] [build-stdout] [INFO] sys_path is: ['/opt/homebrew/Caskroom/codeql/2.27.0/codeql/python/tools', '/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python39.zip', '/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9', '/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/lib-dynload']
+[2026-11-29 21:26:50] [build-stdout] [INFO] Python version 3.9.6
+[2026-11-29 21:26:50] [build-stdout] [INFO] Python extractor version 7.1.9
+[2026-11-29 21:26:51] [build-stdout] [INFO] [6] Extracted file /Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Gemini_task1/task1.py in 25ms
+[2026-11-29 21:26:51] [build-stdout] [INFO] [9] Skipped built-in file /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/os.py
+[2026-11-29 21:26:51] [build-stdout] [INFO] Processed 2 modules in 0.30s
+Finalizing database at /Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Gemini_task1.
+Running pre-finalize script /opt/homebrew/Caskroom/codeql/2.27.0/codeql/python/tools/pre-finalize.sh in /Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Gemini_task1.
+Running command in /Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Gemini_task1: [/opt/homebrew/Caskroom/codeql/2.27.0/codeql/python/tools/pre-finalize.sh]
+[2026-11-29 21:26:51] [build-stderr] Scanning for files in /Users/kittylapietopie2/Desktop/SOFT469/469Project/results/sources/Gemini_task1...
+Pre-finalize script /opt/homebrew/Caskroom/codeql/2.27.0/codeql/python/tools/pre-finalize.sh completed in 358 ms.
+Running TRAP import for CodeQL database at /Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Gemini_task1...
+Importing TRAP files
+Merging relations
+Finished writing database (relations: 48.51 KiB; string pool: 2.06 MiB).
+TRAP import complete (547ms).
+Finished zipping source archive (1.86 KiB).
+Successfully created database at /Users/kittylapietopie2/Desktop/SOFT469/469Project/results/.work/databases/Gemini_task1.

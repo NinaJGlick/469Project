@@ -1,0 +1,5 @@
+task,condition,samples,bandit_total,codeql_total,codeql_extended_total,bandit_loc
+1,Minimal context,4,4,3,3,408
+2,General context,4,2,0,0,1013
+3,Security context,4,1,0,2,1143
+4,Explicit security context,4,0,0,1,1223
