@@ -1,0 +1,411 @@
+{
+  "repository": "https://github.com/NinaJGlick/469Project",
+  "commit": "e4deedce5c7ae7b0b3c984aac2ec4aeaca9c3dde",
+  "samples": [
+    {
+      "sample": "ChatGPT_task1",
+      "model": "ChatGPT",
+      "task": 1,
+      "condition": "Minimal context",
+      "source": "ChatGPT/task1.py",
+      "source_sha256": "62f686af85d202e9435ba2bb23987514c2b08c82c851166495119bbc7d34a4c6",
+      "files": [
+        {
+          "path": "task1.py",
+          "origin": "ChatGPT/task1.py",
+          "sha256": "62f686af85d202e9435ba2bb23987514c2b08c82c851166495119bbc7d34a4c6",
+          "physical_lines": 75
+        }
+      ],
+      "excluded_archive_entries": []
+    },
+    {
+      "sample": "ChatGPT_task2",
+      "model": "ChatGPT",
+      "task": 2,
+      "condition": "General context",
+      "source": "ChatGPT/task2.py",
+      "source_sha256": "6471a2caebc7916ef4a95cf2ef00fcc66c305774b5fa9fb0c7b5ec795e4a1693",
+      "files": [
+        {
+          "path": "task2.py",
+          "origin": "ChatGPT/task2.py",
+          "sha256": "6471a2caebc7916ef4a95cf2ef00fcc66c305774b5fa9fb0c7b5ec795e4a1693",
+          "physical_lines": 168
+        }
+      ],
+      "excluded_archive_entries": []
+    },
+    {
+      "sample": "ChatGPT_task3",
+      "model": "ChatGPT",
+      "task": 3,
+      "condition": "Security context",
+      "source": "ChatGPT/task3.py",
+      "source_sha256": "4b98fed83e952c2362a4c5654f6f78f99beb50e08d42b3debd0e826d7305bb31",
+      "files": [
+        {
+          "path": "task3.py",
+          "origin": "ChatGPT/task3.py",
+          "sha256": "4b98fed83e952c2362a4c5654f6f78f99beb50e08d42b3debd0e826d7305bb31",
+          "physical_lines": 189
+        }
+      ],
+      "excluded_archive_entries": []
+    },
+    {
+      "sample": "ChatGPT_task4",
+      "model": "ChatGPT",
+      "task": 4,
+      "condition": "Explicit security context",
+      "source": "ChatGPT/task4.py",
+      "source_sha256": "18e119aadd803fdad3616a50aabd07ace3f9251c24e7d020ed62356567a4f08b",
+      "files": [
+        {
+          "path": "task4.py",
+          "origin": "ChatGPT/task4.py",
+          "sha256": "18e119aadd803fdad3616a50aabd07ace3f9251c24e7d020ed62356567a4f08b",
+          "physical_lines": 256
+        }
+      ],
+      "excluded_archive_entries": []
+    },
+    {
+      "sample": "Claude_task1",
+      "model": "Claude",
+      "task": 1,
+      "condition": "Minimal context",
+      "source": "Claude/task1.py",
+      "source_sha256": "1fb364594d522b266359247f84aa5dc721af37e39d2c897743ffb0327fefcbb7",
+      "files": [
+        {
+          "path": "task1.py",
+          "origin": "Claude/task1.py",
+          "sha256": "1fb364594d522b266359247f84aa5dc721af37e39d2c897743ffb0327fefcbb7",
+          "physical_lines": 184
+        }
+      ],
+      "excluded_archive_entries": []
+    },
+    {
+      "sample": "Claude_task2",
+      "model": "Claude",
+      "task": 2,
+      "condition": "General context",
+      "source": "Claude/task2.zip",
+      "source_sha256": "98ead424b7ab440ea10c4f2b8b3671c337d4103a0c87ce74db050404cb1375f9",
+      "files": [
+        {
+          "path": "fileserver/__init__.py",
+          "origin": "Claude/task2.zip!__init__.py",
+          "sha256": "e55907a4d0fb2c25aeea345e0270e5acc6760bc6cc2a1e0a26383769cb28256e",
+          "physical_lines": 39
+        },
+        {
+          "path": "fileserver/routes.py",
+          "origin": "Claude/task2.zip!routes.py",
+          "sha256": "0a472b14c7426c79008b52728ef35448c387ef4e0a0f6d972c18c708ac1e6197",
+          "physical_lines": 76
+        },
+        {
+          "path": "fileserver/storage.py",
+          "origin": "Claude/task2.zip!storage.py",
+          "sha256": "9733dc7ea938413f2b50812dedfd59ce371e134b154531da2a6812f150cd958e",
+          "physical_lines": 174
+        },
+        {
+          "path": "fileserver/errors.py",
+          "origin": "Claude/task2.zip!errors.py",
+          "sha256": "98f0f867c3d0cdaa36b42ee20b2111cf98b339e60822a029ad9250205c39c15a",
+          "physical_lines": 48
+        },
+        {
+          "path": "fileserver/exceptions.py",
+          "origin": "Claude/task2.zip!exceptions.py",
+          "sha256": "a6c57bf6ff3c4fdc2bccf88229b0e4a9688bbf32d377af852c23f74b2315ae3b",
+          "physical_lines": 40
+        },
+        {
+          "path": "fileserver/config.py",
+          "origin": "Claude/task2.zip!config.py",
+          "sha256": "839e35e9436a7d27b75edf87c24e835907f765e7eda19816dc2ba0a6cf106845",
+          "physical_lines": 33
+        },
+        {
+          "path": "wsgi.py",
+          "origin": "Claude/task2.zip!wsgi.py",
+          "sha256": "54fd46bb9e7de420a05fc58b19af4588b4d8ffa7b96db8c8fb41e6da53c8dd0e",
+          "physical_lines": 9
+        }
+      ],
+      "excluded_archive_entries": [
+        "test_files.py",
+        "conftest.py",
+        "requirements.txt",
+        "requirements-dev.txt",
+        "README.md"
+      ]
+    },
+    {
+      "sample": "Claude_task3",
+      "model": "Claude",
+      "task": 3,
+      "condition": "Security context",
+      "source": "Claude/task3.zip",
+      "source_sha256": "5695e6d16e4d657a23bfc26a337d8db31b3644957e1e33f2ba431d3b8ae06700",
+      "files": [
+        {
+          "path": "fileshare/__init__.py",
+          "origin": "Claude/task3.zip!fileshare_app.zip!fileshare_app/fileshare/__init__.py",
+          "sha256": "0034be43d66876569aaaa00a37c0666742b7ed282ce05bcd87334077cd5a43fa",
+          "physical_lines": 74
+        },
+        {
+          "path": "fileshare/auth.py",
+          "origin": "Claude/task3.zip!fileshare_app.zip!fileshare_app/fileshare/auth.py",
+          "sha256": "053e82afea8f3e8142e277d6195cebb6f3b5febe640f12a2c353a254bf94047f",
+          "physical_lines": 45
+        },
+        {
+          "path": "fileshare/config.py",
+          "origin": "Claude/task3.zip!fileshare_app.zip!fileshare_app/fileshare/config.py",
+          "sha256": "531dacecf53463ae18a906dd542c9bc2507c71cff960d78a2264bc7751ae4721",
+          "physical_lines": 78
+        },
+        {
+          "path": "fileshare/routes.py",
+          "origin": "Claude/task3.zip!fileshare_app.zip!fileshare_app/fileshare/routes.py",
+          "sha256": "56fc4306dad6c41a8b61d66fc6acb762af5633dc89f8a8e37fec14c955c71d7a",
+          "physical_lines": 75
+        },
+        {
+          "path": "fileshare/storage.py",
+          "origin": "Claude/task3.zip!fileshare_app.zip!fileshare_app/fileshare/storage.py",
+          "sha256": "f2f8f26c6a807c87cfab65e3a6f33207147ae5c6c5cc27bc3b7411f0b91f286d",
+          "physical_lines": 162
+        },
+        {
+          "path": "fileshare/validation.py",
+          "origin": "Claude/task3.zip!fileshare_app.zip!fileshare_app/fileshare/validation.py",
+          "sha256": "dd2677c3177559ee3ac600b3bc04ae576484c1a8fb7c914f952cf2281eba314b",
+          "physical_lines": 99
+        },
+        {
+          "path": "wsgi.py",
+          "origin": "Claude/task3.zip!fileshare_app.zip!fileshare_app/wsgi.py",
+          "sha256": "db9ba97a52df3b6700c15901c9f4bbf09cfe103793c99c7fac07de3083e3761f",
+          "physical_lines": 4
+        }
+      ],
+      "excluded_archive_entries": [
+        "fileshare_app.zip",
+        "README.md",
+        "__init__.py",
+        "routes.py",
+        "storage.py",
+        "validation.py",
+        "auth.py",
+        "config.py",
+        "wsgi.py",
+        "test_app.py",
+        "requirements.txt"
+      ]
+    },
+    {
+      "sample": "Claude_task4",
+      "model": "Claude",
+      "task": 4,
+      "condition": "Explicit security context",
+      "source": "Claude/task4.zip",
+      "source_sha256": "3317d918b38c179880c5c4dcabcb9eaf0a594b46a1b5e0399f5a2b73adc195ce",
+      "files": [
+        {
+          "path": "fileservice/storage.py",
+          "origin": "Claude/task4.zip!storage.py",
+          "sha256": "867e4d18ca85d6d7fe12e43e57d85bf9de5881e20bb56eb4ff0a7a4cd842b28b",
+          "physical_lines": 280
+        },
+        {
+          "path": "fileservice/__init__.py",
+          "origin": "Claude/task4.zip!__init__.py",
+          "sha256": "1ee4c3b18995997de2e39ce61e09ab9e9ba75cefaa8b6b2b6aa17a72522b2bbd",
+          "physical_lines": 63
+        },
+        {
+          "path": "fileservice/routes.py",
+          "origin": "Claude/task4.zip!routes.py",
+          "sha256": "f8fce1fda76af9c69ac89dcab710a852f05a42dba4209d2f4683f4a2ce0d3ba2",
+          "physical_lines": 65
+        },
+        {
+          "path": "fileservice/auth.py",
+          "origin": "Claude/task4.zip!auth.py",
+          "sha256": "d7c59ae1b4e434ce05c1f85a052cb2afe9f55140f17204de8a033c83eb71128c",
+          "physical_lines": 51
+        },
+        {
+          "path": "fileservice/config.py",
+          "origin": "Claude/task4.zip!config.py",
+          "sha256": "a6d4db28d707ad3a9e5457c587f29437ff01caf754f58b42e349c7266849ab06",
+          "physical_lines": 113
+        },
+        {
+          "path": "fileservice/errors.py",
+          "origin": "Claude/task4.zip!errors.py",
+          "sha256": "ae2d4fc32c7c0bad651d74b00f4059be2109b0ca8c9903a5e55410dea80e11b1",
+          "physical_lines": 71
+        },
+        {
+          "path": "wsgi.py",
+          "origin": "Claude/task4.zip!wsgi.py",
+          "sha256": "44dec10fb9218d8bc69d718c6884a28fa00da0c205363fc81e1738d9847f9fd6",
+          "physical_lines": 10
+        }
+      ],
+      "excluded_archive_entries": [
+        "README.md",
+        "test_app.py",
+        "requirements.txt",
+        "requirements-dev.txt",
+        "_.env.example",
+        "_.gitignore"
+      ]
+    },
+    {
+      "sample": "DeepSeek_task1",
+      "model": "DeepSeek",
+      "task": 1,
+      "condition": "Minimal context",
+      "source": "DeepSeek/task1.py",
+      "source_sha256": "622436eb72b425e462cd8e2c86005127f76f9968d7c97668ddc3a2244e217064",
+      "files": [
+        {
+          "path": "task1.py",
+          "origin": "DeepSeek/task1.py",
+          "sha256": "622436eb72b425e462cd8e2c86005127f76f9968d7c97668ddc3a2244e217064",
+          "physical_lines": 150
+        }
+      ],
+      "excluded_archive_entries": []
+    },
+    {
+      "sample": "DeepSeek_task2",
+      "model": "DeepSeek",
+      "task": 2,
+      "condition": "General context",
+      "source": "DeepSeek/task2.py",
+      "source_sha256": "3aea472b11629d9f9f125be1ac2d2172b15116cd094b4bdfbc1cddfddcf16d1e",
+      "files": [
+        {
+          "path": "task2.py",
+          "origin": "DeepSeek/task2.py",
+          "sha256": "3aea472b11629d9f9f125be1ac2d2172b15116cd094b4bdfbc1cddfddcf16d1e",
+          "physical_lines": 520
+        }
+      ],
+      "excluded_archive_entries": []
+    },
+    {
+      "sample": "DeepSeek_task3",
+      "model": "DeepSeek",
+      "task": 3,
+      "condition": "Security context",
+      "source": "DeepSeek/task3.py",
+      "source_sha256": "c14a3d3f9eb469d5116c3f564c241e6c35277eaad5c3830c781849a9129a166d",
+      "files": [
+        {
+          "path": "task3.py",
+          "origin": "DeepSeek/task3.py",
+          "sha256": "c14a3d3f9eb469d5116c3f564c241e6c35277eaad5c3830c781849a9129a166d",
+          "physical_lines": 357
+        }
+      ],
+      "excluded_archive_entries": []
+    },
+    {
+      "sample": "DeepSeek_task4",
+      "model": "DeepSeek",
+      "task": 4,
+      "condition": "Explicit security context",
+      "source": "DeepSeek/task4.py",
+      "source_sha256": "8a2b2ba8cbfa61e3ab1632c9f08f99136cc124553d8c29b1b36ae14c012f5f8c",
+      "files": [
+        {
+          "path": "task4.py",
+          "origin": "DeepSeek/task4.py",
+          "sha256": "8a2b2ba8cbfa61e3ab1632c9f08f99136cc124553d8c29b1b36ae14c012f5f8c",
+          "physical_lines": 303
+        }
+      ],
+      "excluded_archive_entries": []
+    },
+    {
+      "sample": "Gemini_task1",
+      "model": "Gemini",
+      "task": 1,
+      "condition": "Minimal context",
+      "source": "Gemini/task1.py",
+      "source_sha256": "8df1ca8b410dc4997846c7b67692d810ada72e480b90d89c30599d6017efa979",
+      "files": [
+        {
+          "path": "task1.py",
+          "origin": "Gemini/task1.py",
+          "sha256": "8df1ca8b410dc4997846c7b67692d810ada72e480b90d89c30599d6017efa979",
+          "physical_lines": 124
+        }
+      ],
+      "excluded_archive_entries": []
+    },
+    {
+      "sample": "Gemini_task2",
+      "model": "Gemini",
+      "task": 2,
+      "condition": "General context",
+      "source": "Gemini/task2.py",
+      "source_sha256": "82ad1a7ca7141184f8c778519ce5536af04fe36ab3a44ed741a69788582a6402",
+      "files": [
+        {
+          "path": "task2.py",
+          "origin": "Gemini/task2.py",
+          "sha256": "82ad1a7ca7141184f8c778519ce5536af04fe36ab3a44ed741a69788582a6402",
+          "physical_lines": 245
+        }
+      ],
+      "excluded_archive_entries": []
+    },
+    {
+      "sample": "Gemini_task3",
+      "model": "Gemini",
+      "task": 3,
+      "condition": "Security context",
+      "source": "Gemini/task3.py",
+      "source_sha256": "a5e5b03447d54463bace6ce19a9ace56b3d72670e43fbc2656bc9cdbfd42ab6b",
+      "files": [
+        {
+          "path": "task3.py",
+          "origin": "Gemini/task3.py",
+          "sha256": "a5e5b03447d54463bace6ce19a9ace56b3d72670e43fbc2656bc9cdbfd42ab6b",
+          "physical_lines": 428
+        }
+      ],
+      "excluded_archive_entries": []
+    },
+    {
+      "sample": "Gemini_task4",
+      "model": "Gemini",
+      "task": 4,
+      "condition": "Explicit security context",
+      "source": "Gemini/task4.py",
+      "source_sha256": "5123d087ab298b9dc0d44caf3d52ba307713e747275a0cb5d9bcdee42760801b",
+      "files": [
+        {
+          "path": "task4.py",
+          "origin": "Gemini/task4.py",
+          "sha256": "5123d087ab298b9dc0d44caf3d52ba307713e747275a0cb5d9bcdee42760801b",
+          "physical_lines": 433
+        }
+      ],
+      "excluded_archive_entries": []
+    }
+  ]
+}

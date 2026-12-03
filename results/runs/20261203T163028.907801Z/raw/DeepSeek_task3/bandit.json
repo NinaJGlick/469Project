@@ -1,0 +1,54 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-03T16:32:28Z",
+  "metrics": {
+    "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/runs/20261203T163028.907801Z/sources/DeepSeek_task3/task3.py": {
+      "CONFIDENCE.HIGH": 1,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 1,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 255,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "_totals": {
+      "CONFIDENCE.HIGH": 1,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 1,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 255,
+      "nosec": 0,
+      "skipped_tests": 0
+    }
+  },
+  "results": [
+    {
+      "code": "310     app.config[\"UPLOAD_DIR\"].mkdir(parents=True, exist_ok=True)\n311     os.chmod(app.config[\"UPLOAD_DIR\"], 0o750)\n312 \n",
+      "col_offset": 4,
+      "end_col_offset": 45,
+      "filename": "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/runs/20261203T163028.907801Z/sources/DeepSeek_task3/task3.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 732,
+        "link": "https://cwe.mitre.org/data/definitions/732.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Chmod setting a permissive mask 0o750 on file (NOT PARSED).",
+      "line_number": 311,
+      "line_range": [
+        311
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b103_set_bad_file_permissions.html",
+      "test_id": "B103",
+      "test_name": "set_bad_file_permissions"
+    }
+  ]
+}

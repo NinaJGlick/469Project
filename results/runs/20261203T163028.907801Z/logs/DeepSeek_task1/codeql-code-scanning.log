@@ -1,0 +1,194 @@
+COMMAND: ["codeql", "database", "analyze", "/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/runs/20261203T163028.907801Z/.work/databases/1796315429461261000/DeepSeek_task1", "/Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/codeql-suites/python-code-scanning.qls", "--format=sarifv2.1.0", "--output=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/runs/20261203T163028.907801Z/raw/DeepSeek_task1/codeql-code-scanning.sarif", "--threads=2", "--ram=4096", "--sarif-add-baseline-file-info", "--common-caches=/Users/kittylapietopie2/Desktop/SOFT469/469Project/results/runs/20261203T163028.907801Z/.work/cache"]
+Running queries.
+Resolving data extensions.
+Finished resolving data extensions.
+Loading data extensions.
+Finished loading data extensions.
+Not caching stages during query-loading, since max heap size is only 1800 MB.
+[1/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-209/StackTraceExposure.qlx.
+[2/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-094/CodeInjection.qlx.
+[3/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-1275/SameSiteNoneCookie.qlx.
+[4/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-601/UrlRedirect.qlx.
+[5/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-326/WeakCryptoKey.qlx.
+[6/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-113/HeaderInjection.qlx.
+[7/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-327/InsecureDefaultProtocol.qlx.
+[8/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-327/BrokenCryptoAlgorithm.qlx.
+[9/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-943/NoSqlInjection.qlx.
+[10/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-327/InsecureProtocol.qlx.
+[11/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-327/WeakSensitiveDataHashing.qlx.
+[12/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-918/FullServerSideRequestForgery.qlx.
+[13/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-285/PamAuthorization.qlx.
+[14/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-614/InsecureCookie.qlx.
+[15/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-089/SqlInjection.qlx.
+[16/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-074/TemplateInjection.qlx.
+[17/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-020/IncompleteHostnameRegExp.qlx.
+[18/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-020/IncompleteUrlSubstringSanitization.qlx.
+[19/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-020/OverlyLargeRange.qlx.
+[20/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-020/CookieInjection.qlx.
+[21/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-215/FlaskDebug.qlx.
+[22/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CVE-2018-1281/BindToAllInterfaces.qlx.
+[23/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-090/LdapInjection.qlx.
+[24/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-295/MissingHostKeyValidation.qlx.
+[25/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-377/InsecureTemporaryFile.qlx.
+[26/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-116/BadTagFilter.qlx.
+[27/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-776/XmlBomb.qlx.
+[28/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-312/CleartextStorage.qlx.
+[29/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-352/CSRFProtectionDisabled.qlx.
+[30/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-312/CleartextLogging.qlx.
+[31/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-502/UnsafeDeserialization.qlx.
+[32/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-730/RegexInjection.qlx.
+[33/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-730/ReDoS.qlx.
+[34/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-1004/NonHttpOnlyCookie.qlx.
+[35/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-730/PolynomialReDoS.qlx.
+[36/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-022/PathInjection.qlx.
+[37/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-611/Xxe.qlx.
+[38/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-078/CommandInjection.qlx.
+[39/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-643/XpathInjection.qlx.
+[40/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Expressions/UseofInput.qlx.
+[41/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Diagnostics/ExtractedFiles.qlx.
+[42/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Diagnostics/ExtractionWarnings.qlx.
+[43/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Summary/LinesOfCode.qlx.
+[44/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Summary/LinesOfUserCode.qlx.
+[45/45] Loaded /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-079/ReflectedXss.qlx.
+Starting evaluation of codeql/python-queries/Diagnostics/ExtractedFiles.ql.
+Starting evaluation of codeql/python-queries/Diagnostics/ExtractionWarnings.ql.
+Starting evaluation of codeql/python-queries/Expressions/UseofInput.ql.
+[1/45 eval 152ms] Evaluation done; writing results to codeql/python-queries/Diagnostics/ExtractedFiles.bqrs.
+[2/45 eval 161ms] Evaluation done; writing results to codeql/python-queries/Diagnostics/ExtractionWarnings.bqrs.
+Starting evaluation of codeql/python-queries/Security/CVE-2018-1281/BindToAllInterfaces.ql.
+[3/45 eval 604ms] Evaluation done; writing results to codeql/python-queries/Expressions/UseofInput.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-020/CookieInjection.ql.
+[4/45 eval 268ms] Evaluation done; writing results to codeql/python-queries/Security/CVE-2018-1281/BindToAllInterfaces.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-020/IncompleteHostnameRegExp.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-020/IncompleteUrlSubstringSanitization.ql.
+[5/45 eval 1ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-020/IncompleteHostnameRegExp.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-020/OverlyLargeRange.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-022/PathInjection.ql.
+[6/45 eval 4ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-020/IncompleteUrlSubstringSanitization.bqrs.
+[7/45 eval 2ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-020/OverlyLargeRange.bqrs.
+[8/45 eval 48ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-020/CookieInjection.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-074/TemplateInjection.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-078/CommandInjection.ql.
+[9/45 eval 75ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-022/PathInjection.bqrs.
+[10/45 eval 51ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-074/TemplateInjection.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-079/ReflectedXss.ql.
+[11/45 eval 19ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-078/CommandInjection.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-089/SqlInjection.ql.
+[12/45 eval 23ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-089/SqlInjection.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-090/LdapInjection.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-094/CodeInjection.ql.
+[13/45 eval 40ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-079/ReflectedXss.bqrs.
+[14/45 eval 29ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-090/LdapInjection.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-1004/NonHttpOnlyCookie.ql.
+[15/45 eval 35ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-094/CodeInjection.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-113/HeaderInjection.ql.
+[16/45 eval 13ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-1004/NonHttpOnlyCookie.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-116/BadTagFilter.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-1275/SameSiteNoneCookie.ql.
+[17/45 eval 1ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-116/BadTagFilter.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-209/StackTraceExposure.ql.
+[18/45 eval 6ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-1275/SameSiteNoneCookie.bqrs.
+[19/45 eval 16ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-113/HeaderInjection.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-215/FlaskDebug.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-285/PamAuthorization.ql.
+[20/45 eval 4ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-215/FlaskDebug.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-295/MissingHostKeyValidation.ql.
+[21/45 eval 10ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-285/PamAuthorization.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-312/CleartextLogging.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-312/CleartextStorage.ql.
+[22/45 eval 25ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-209/StackTraceExposure.bqrs.
+[23/45 eval 5ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-295/MissingHostKeyValidation.bqrs.
+[24/45 eval 12ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-312/CleartextLogging.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-326/WeakCryptoKey.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-327/BrokenCryptoAlgorithm.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-327/InsecureDefaultProtocol.ql.
+[25/45 eval 2ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-326/WeakCryptoKey.bqrs.
+[26/45 eval 1ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-327/BrokenCryptoAlgorithm.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-327/InsecureProtocol.ql.
+[27/45 eval 6ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-327/InsecureDefaultProtocol.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-327/WeakSensitiveDataHashing.ql.
+[28/45 eval 28ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-312/CleartextStorage.bqrs.
+[29/45 eval 15ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-327/WeakSensitiveDataHashing.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-352/CSRFProtectionDisabled.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-377/InsecureTemporaryFile.ql.
+[30/45 eval 1ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-352/CSRFProtectionDisabled.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-502/UnsafeDeserialization.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-601/UrlRedirect.ql.
+[31/45 eval 6ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-377/InsecureTemporaryFile.bqrs.
+[32/45 eval 25ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-327/InsecureProtocol.bqrs.
+[33/45 eval 18ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-502/UnsafeDeserialization.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-611/Xxe.ql.
+[34/45 eval 21ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-601/UrlRedirect.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-614/InsecureCookie.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-643/XpathInjection.ql.
+[35/45 eval 1ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-614/InsecureCookie.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-730/PolynomialReDoS.ql.
+[36/45 eval 6ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-643/XpathInjection.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-730/ReDoS.ql.
+[37/45 eval 2ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-730/PolynomialReDoS.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-730/RegexInjection.ql.
+[38/45 eval 2ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-730/ReDoS.bqrs.
+[39/45 eval 22ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-611/Xxe.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-776/XmlBomb.ql.
+[40/45 eval 9ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-730/RegexInjection.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-918/FullServerSideRequestForgery.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-943/NoSqlInjection.ql.
+[41/45 eval 15ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-776/XmlBomb.bqrs.
+[42/45 eval 32ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-918/FullServerSideRequestForgery.bqrs.
+Starting evaluation of codeql/python-queries/Summary/LinesOfCode.ql.
+Starting evaluation of codeql/python-queries/Summary/LinesOfUserCode.ql.
+[43/45 eval 2ms] Evaluation done; writing results to codeql/python-queries/Summary/LinesOfCode.bqrs.
+[44/45 eval 33ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-943/NoSqlInjection.bqrs.
+[45/45 eval 126ms] Evaluation done; writing results to codeql/python-queries/Summary/LinesOfUserCode.bqrs.
+Shutting down query evaluator.
+Interpreting results.
+Resolving extensions
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-094/CodeInjection.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-209/StackTraceExposure.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-601/UrlRedirect.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-1275/SameSiteNoneCookie.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-326/WeakCryptoKey.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-113/HeaderInjection.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-943/NoSqlInjection.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-327/InsecureDefaultProtocol.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-327/BrokenCryptoAlgorithm.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-327/InsecureProtocol.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-327/WeakSensitiveDataHashing.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-918/FullServerSideRequestForgery.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-285/PamAuthorization.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-614/InsecureCookie.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-089/SqlInjection.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-074/TemplateInjection.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-020/IncompleteHostnameRegExp.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-020/CookieInjection.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-020/IncompleteUrlSubstringSanitization.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-020/OverlyLargeRange.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-215/FlaskDebug.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-090/LdapInjection.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CVE-2018-1281/BindToAllInterfaces.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-295/MissingHostKeyValidation.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-377/InsecureTemporaryFile.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-116/BadTagFilter.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-776/XmlBomb.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-312/CleartextStorage.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-312/CleartextLogging.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-352/CSRFProtectionDisabled.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-502/UnsafeDeserialization.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-730/RegexInjection.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-730/ReDoS.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-730/PolynomialReDoS.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-1004/NonHttpOnlyCookie.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-022/PathInjection.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-611/Xxe.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-078/CommandInjection.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-643/XpathInjection.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Security/CWE-079/ReflectedXss.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Expressions/UseofInput.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Diagnostics/ExtractedFiles.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Diagnostics/ExtractionWarnings.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Summary/LinesOfCode.ql...
+Interpreting /Users/kittylapietopie2/.codeql/packages/codeql/python-queries/1.8.10/Summary/LinesOfUserCode.ql...
+Reading source archive /Users/kittylapietopie2/Desktop/SOFT469/469Project/results/runs/20261203T163028.907801Z/.work/databases/1796315429461261000/DeepSeek_task1/src.zip
+CodeQL scanned 1 out of 1 Python files in this invocation. Typically CodeQL is configured to analyze a single CodeQL language per invocation, so check other invocations to determine overall coverage information.
+Exporting results to SARIF v2.1.0...
+Exported results to SARIF v2.1.0 (42ms).
